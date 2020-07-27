@@ -1,1 +1,1 @@
-Welcome to the vue-router-sample wiki!
+Welcome to the vue-router-sample wiki.
